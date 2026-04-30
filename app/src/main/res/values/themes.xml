@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.WbankirApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#ffffff</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#ffffff</item>
+    </style>
+    <style name="Theme.WbankirApp" parent="Base.Theme.WbankirApp" />
+    <style name="Theme.WbankirApp.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
